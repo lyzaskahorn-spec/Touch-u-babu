@@ -379,7 +379,7 @@ class MacroAccessibilityService : AccessibilityService(), FloatingPanelControlle
         }
     }
 
-    private inline fun updateStatus(transform: (EngineStatus) -> EngineStatus) {
+    private fun updateStatus(transform: (EngineStatus) -> EngineStatus) {
         val next = transform(_status.value)
         _status.value = next
         if (::panelController.isInitialized && panelController.isPanelShown()) {
