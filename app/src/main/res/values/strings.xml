@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TouchLoop Macro</string>
+    <string name="accessibility_service_label">TouchLoop Macro Touch Engine</string>
+    <string name="accessibility_service_description">Captures and replays user-recorded touch, swipe, drag, and multi-touch gestures for gameplay automation. Does not read passwords, messages, or screen text.</string>
+
+    <string name="notification_channel_name">Macro Playback Engine</string>
+    <string name="notification_channel_desc">Keeps recorded touch macro recording and replay active over games.</string>
+    <string name="notification_idle_text">Floating macro panel active</string>
+    <string name="notification_recording_text">Recording gameplay touches…</string>
+    <string name="notification_replaying_text">Replaying macro (loop #%1$d)</string>
+
+    <string name="section_permissions">1. Required Permissions (Android 10+)</string>
+    <string name="perm_accessibility_title">Accessibility Gesture Engine</string>
+    <string name="perm_accessibility_desc">Enables touch dispatch (taps, swipes, long presses, multi-touch) without root.</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Ensures floating controls remain visible across all game windows.</string>
+    <string name="perm_notification_title">Engine Notification (Android 13+)</string>
+    <string name="perm_notification_desc">Required for reliable foreground execution during long replay sessions.</string>
+
+    <string name="status_granted">Granted</string>
+    <string name="status_required">Required</string>
+    <string name="status_optional_recommended">Recommended</string>
+    <string name="status_required_android13">Required on Android 13+</string>
+    <string name="action_enable">Enable</string>
+
+    <string name="launch_floating_panel">Launch Floating Control Panel</string>
+    <string name="hide_floating_panel">Hide Floating Control Panel</string>
+    <string name="panel_launched_hint">Floating panel active. Switch to your game to record.</string>
+    <string name="enable_accessibility_first">Please enable TouchLoop Macro in Accessibility Settings first.</string>
+
+    <string name="section_saved_macros">2. Saved Gameplay Macros</string>
+    <string name="empty_macros_hint">No saved macros yet. Launch the floating panel, tap Start Recording over your game, then save your sequence.</string>
+
+    <string name="section_limitations">3. Android Non-Root Technical Notes</string>
+    <string name="limitations_body">• Touch Replay uses Android AccessibilityService.dispatchGesture() (no root or hidden APIs).\n• While recording, a transparent capture overlay records exact X/Y coordinates and forwards each completed gesture to the game underneath.\n• Android caps simultaneous multi-touch strokes at device hardware max (typically 10) and single gesture duration at 60s.\n• Apps using FLAG_SECURE or setHideOverlayWindows() may restrict third-party overlays on Android 12+.</string>
+
+    <string name="btn_start_recording">Start Rec</string>
+    <string name="btn_stop_recording">Stop Rec</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_stop_replay">Stop Play</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_load">Load</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_stop">Stop</string>
+
+    <string name="no_macro_loaded">No macro loaded</string>
+    <string name="recording_unsaved_name">Recording in progress…</string>
+    <string name="record_before_play">Record or load a macro before playing.</string>
+    <string name="nothing_to_save">Record at least one touch action before saving.</string>
+    <string name="no_saved_macros">No saved recordings found.</string>
+    <string name="save_macro_title">Save Gameplay Macro</string>
+    <string name="load_macro_title">Load Saved Macro</string>
+    <string name="rename_macro_title">Rename Macro</string>
+    <string name="delete_macro_title">Delete Macro</string>
+    <string name="delete_macro_confirm">Delete \"%1$s\" permanently?</string>
+    <string name="macro_name_hint">Enter macro name (e.g. Daily Farm)</string>
+    <string name="macro_saved_toast">Saved \"%1$s\"</string>
+    <string name="macro_loaded_toast">Loaded \"%1$s\"</string>
+</resources>
